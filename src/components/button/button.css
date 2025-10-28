@@ -1,0 +1,55 @@
+button {
+    padding: 10px 22px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    background: transparent;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.25s ease-in-out;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+    }
+    
+    button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.35);
+    border-color: #fff;
+    }
+    
+    /* Rang variantlari */
+    .red {
+    background: linear-gradient(145deg, #ff3b3b, #b71c1c);
+    }
+    
+    .green {
+    background: linear-gradient(145deg, #00c853, #2e7d32);
+    }
+    
+    .blue {
+    background: linear-gradient(145deg, #2979ff, #0d47a1);
+    }
+    
+    .black {
+    background: linear-gradient(145deg, #2e2e2e, #000);
+    }
+    
+    button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    /* 1-chi button */
+
+
+  button:nth-child(5) {
+    color: black;
+  }
+  
+  /* 2-chi button */
+button:nth-child(6) {
+    color: black;
+  }
+  
+    
